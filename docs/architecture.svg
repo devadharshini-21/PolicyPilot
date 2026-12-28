@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="PolicyPilot Hybrid RAG Architecture">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .bg { fill: #0F172A; stroke: #1E293B; stroke-width: 1.5; }
+      .box { fill: #162033; stroke: #3B82F6; stroke-width: 1.6; rx: 10; }
+      .box-teal { fill: #0F292E; stroke: #14B8A6; stroke-width: 1.8; rx: 10; }
+      .box-violet { fill: #1E1B3A; stroke: #8B5CF6; stroke-width: 1.6; rx: 10; }
+      .title { font: 700 13px system-ui, -apple-system, sans-serif; fill: #F8FAFC; text-anchor: middle; }
+      .sub { font: 400 11px system-ui, -apple-system, sans-serif; fill: #94A3B8; text-anchor: middle; }
+      .line { stroke: #64748B; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .label { font: 600 11px system-ui, -apple-system, sans-serif; fill: #38BDF8; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="960" height="360" rx="12"/>
+
+  <!-- Offline Ingestion -->
+  <rect class="box" x="24" y="28" width="175" height="68" rx="10"/>
+  <text class="title" x="111" y="56">20 Policy Markdowns</text>
+  <text class="sub" x="111" y="74">104 sections + metadata</text>
+
+  <line class="line" x1="199" y1="62" x2="245" y2="62"/>
+
+  <rect class="box" x="248" y="28" width="185" height="68" rx="10"/>
+  <text class="title" x="340" y="56">BGE-small-en-v1.5</text>
+  <text class="sub" x="340" y="74">384-d embeddings</text>
+
+  <line class="line" x1="433" y1="62" x2="479" y2="62"/>
+
+  <rect class="box-teal" x="482" y="28" width="170" height="68" rx="10"/>
+  <text class="title" x="567" y="56">Qdrant + BM25</text>
+  <text class="sub" x="567" y="74">Dense + Sparse indexes</text>
+
+  <!-- Online Query -->
+  <rect class="box-violet" x="24" y="185" width="140" height="72" rx="10"/>
+  <text class="title" x="94" y="216">User Question</text>
+  <text class="sub" x="94" y="234">Streamlit / FastAPI</text>
+
+  <line class="line" x1="164" y1="221" x2="212" y2="175"/>
+  <line class="line" x1="164" y1="221" x2="212" y2="270"/>
+
+  <rect class="box" x="215" y="140" width="160" height="64" rx="10"/>
+  <text class="title" x="295" y="168">Dense Search</text>
+  <text class="sub" x="295" y="186">Qdrant cosine (top-20)</text>
+
+  <rect class="box" x="215" y="238" width="160" height="64" rx="10"/>
+  <text class="title" x="295" y="266">BM25 Keyword</text>
+  <text class="sub" x="295" y="284">BM25Okapi (top-20)</text>
+
+  <line class="line" x1="375" y1="172" x2="425" y2="212"/>
+  <line class="line" x1="375" y1="270" x2="425" y2="230"/>
+
+  <rect class="box-teal" x="428" y="185" width="145" height="72" rx="10"/>
+  <text class="title" x="500" y="216">RRF Fusion</text>
+  <text class="sub" x="500" y="234">1 / (60 + rank)</text>
+
+  <line class="line" x1="573" y1="221" x2="613" y2="221"/>
+
+  <rect class="box-teal" x="616" y="185" width="155" height="72" rx="10"/>
+  <text class="title" x="693" y="216">Cross-Encoder</text>
+  <text class="sub" x="693" y="234">MiniLM-L-6-v2 (top-5)</text>
+
+  <line class="line" x1="771" y1="221" x2="808" y2="221"/>
+
+  <rect class="box-violet" x="811" y="185" width="128" height="72" rx="10"/>
+  <text class="title" x="875" y="216">LLM + Cite</text>
+  <text class="sub" x="875" y="234">Groq / Gemini</text>
+
+  <!-- Eval Loop -->
+  <rect class="box" x="690" y="28" width="249" height="68" rx="10"/>
+  <text class="title" x="814" y="54">Eval Harness + CI Gate</text>
+  <text class="sub" x="814" y="72">70 Qs · Recall@5, MRR, Judge, Safety</text>
+
+  <line class="line" x1="567" y1="96" x2="567" y2="128"/>
+  <text class="label" x="340" y="124">Indexing (104 sections)</text>
+  <text class="label" x="500" y="328">Hybrid + Rerank Pipeline</text>
+</svg>

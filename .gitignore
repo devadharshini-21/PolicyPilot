@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local data and tooling
+qdrant_storage/
+.DS_Store
+.idea/
+
+# Additional secrets
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and model caches
+qdrant_storage/
+.cache/
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

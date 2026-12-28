@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policypilot"
+version = "0.1.0"
+description = "Hybrid RAG customer-support chatbot for Northstar Devices"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.pyrefly]
+search-path = ["src"]
+python-interpreter-path = ".venv/Scripts/python.exe"

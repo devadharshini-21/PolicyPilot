@@ -1,0 +1,21 @@
+doc_id,title,category,filename
+NS-POL-001,Returns Overview and Decision Guide,overview,NS-POL-001_returns-overview.md
+NS-POL-002,Standard Returns (Change of Mind),returns,NS-POL-002_standard-returns.md
+NS-POL-003,Damaged on Arrival Policy,returns,NS-POL-003_damaged-on-arrival.md
+NS-POL-004,Defective Items Policy,returns,NS-POL-004_defective-items.md
+NS-POL-005,Wrong Item or Missing Part Policy,returns,NS-POL-005_wrong-item-received.md
+NS-POL-006,Limited Warranty,warranty,NS-POL-006_limited-warranty.md
+NS-POL-007,Warranty Claims and Repairs,warranty,NS-POL-007_warranty-claims-repairs.md
+NS-POL-008,Refund Processing,refunds,NS-POL-008_refund-processing.md
+NS-POL-009,Return Shipping and Labels,refunds,NS-POL-009_return-shipping.md
+NS-POL-010,Shipping and Delivery,shipping,NS-POL-010_shipping-delivery.md
+NS-POL-011,Lost or Undelivered Packages,shipping,NS-POL-011_lost-undelivered-packages.md
+NS-POL-012,Order Cancellations,orders,NS-POL-012_order-cancellations.md
+NS-POL-013,Non-Returnable and Final Sale Items,returns,NS-POL-013_non-returnable-items.md
+NS-POL-014,Exchanges and Replacements,returns,NS-POL-014_exchanges-replacements.md
+NS-POL-015,"Promotions, Bundles and Free Gifts",promotions,NS-POL-015_promotions-bundles-gifts.md
+NS-POL-016,Gift Cards and Store Credit,payments,NS-POL-016_gift-cards-store-credit.md
+NS-POL-017,"Device Data, Accounts and Activation Locks",devices,NS-POL-017_device-data-activation-locks.md
+NS-POL-018,Business and Bulk Orders,business,NS-POL-018_business-bulk-orders.md
+NS-POL-019,Support and Escalation,support,NS-POL-019_support-escalation.md
+NS-POL-020,Price Adjustments,payments,NS-POL-020_price-adjustments.md

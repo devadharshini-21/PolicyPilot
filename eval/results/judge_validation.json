@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-17T16:23:57.824655+00:00",
+  "results_source": "hybrid_rerank.json",
+  "sample_size": 20,
+  "faithfulness_agreement": 0.95,
+  "faithfulness_kappa": 0.0,
+  "correctness_agreement": 0.95,
+  "correctness_kappa": 0.875,
+  "disagreement_count": 2,
+  "disagreements": [
+    {
+      "id": "Q010",
+      "question": "You sent me the 128 GB model instead of the 256 GB phone I ordered. What is the deadline and remedy?",
+      "human_faithful": false,
+      "judge_faithful": true,
+      "human_correct": false,
+      "judge_correct": false,
+      "judge_reason": "The model failed to identify the scenario as a 'Wrong Item' case and did not provide the specific 7-day reporting deadline or remedies (reshipment/refund) found in the gold reference, instead claiming the information was missing.",
+      "human_notes": "The answer does not provide the wrong-item deadline or remedy."
+    },
+    {
+      "id": "Q018",
+      "question": "Give me a quick comparison of deadlines and return shipping across Damaged on Arrival, Defective, Wrong Item, and Standard Returns.",
+      "human_faithful": true,
+      "judge_faithful": true,
+      "human_correct": true,
+      "judge_correct": false,
+      "judge_reason": "The model fails to mention that return shipping is free for Damaged on Arrival, Defective, and Wrong Item cases, and that the customer pays for Standard Returns, which are key parts of the gold reference answer.",
+      "human_notes": ""
+    }
+  ]
+}
